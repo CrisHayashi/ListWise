@@ -7,7 +7,7 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import com.example.listwise.databinding.FragmentSignUpBinding
 
-class SignUpFragment : Fragment() {
+class SignUpFragmen : Fragment() {
 
     private var _binding: FragmentSignUpBinding? = null
     private val binding get() = _binding!!
